@@ -1,6 +1,6 @@
 {
  "schema": "019a.settle/1",
- "generated_utc": "2026-12-06T03:43:01.213346+00:00",
+ "generated_utc": "2026-12-06T03:48:01.322684+00:00",
  "stations": {
   "KATL": {
    "role": "leading",
@@ -9,7 +9,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -19,6 +19,52 @@
     "error": "<HTTPError 401: 'Unauthorized'>"
    },
    "radar": {
+    "pct10": null,
+    "pct30": null,
+    "pct60": null,
+    "pct30_strong": null,
+    "pct10_any": null,
+    "max_dbz10": null,
+    "max_dbz30": null,
+    "rain_grade_dbz": 20.0,
+    "frame_utc": "2026-12-06T03:45:00Z",
+    "source": "IEM NEXRAD composite (N0Q)",
+    "scan_valid_utc": null,
+    "read_utc": null,
+    "tiles_sha": null,
+    "ring_tiles": null,
+    "radar_quorum": null,
+    "scan_meta_error": null,
+    "coverage10_pct": null,
+    "coverage30_pct": null,
+    "coverage60_pct": null,
+    "product_note": null,
+    "error": "tile fetch failed",
+    "cells": {
+     "nearest": null,
+     "inbound": null,
+     "n_inbound": 0,
+     "cells": [],
+     "n_within_60": 0,
+     "source": "IEM NEXRAD storm attributes",
+     "checked_utc": "2026-12-06T03:47:42Z"
+    },
+    "verdict": "no cell on track and no composite echo within 30 km"
+   },
+   "tile": {
+    "unchanged_min": 30393.0,
+    "since_utc": "2026-11-15T01:15:01.490380+00:00",
+    "site_block_stale": true,
+    "frame_age_min": 3.0,
+    "frame_utc": "2026-12-06T03:45:00Z",
+    "stale": false
+   },
+   "today_in": null,
+   "today_src": null,
+   "today_day": "2026-12-05",
+   "cellin_episode_utc": "2026-12-05T10:08:01.981380+00:00",
+   "cellin_last_utc": "2026-12-05T11:51:01.801947+00:00",
+   "radar_last_usable": {
     "pct10": 0.0,
     "pct30": 0.0,
     "pct60": 0.0,
@@ -54,20 +100,7 @@
      "checked_utc": "2026-12-06T03:40:23Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
-   },
-   "tile": {
-    "unchanged_min": 30388.0,
-    "since_utc": "2026-11-15T01:15:01.490380+00:00",
-    "site_block_stale": true,
-    "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
-    "stale": false
-   },
-   "today_in": null,
-   "today_src": null,
-   "today_day": "2026-12-05",
-   "cellin_episode_utc": "2026-12-05T10:08:01.981380+00:00",
-   "cellin_last_utc": "2026-12-05T11:51:01.801947+00:00"
+   }
   },
   "KAUS": {
    "role": "leading",
@@ -76,7 +109,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -94,13 +127,13 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "b6e85865ba88a6a3",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "23a608c37fda28b7",
     "ring_tiles": {
-     "116,210": "d975bfd9e2f8a25e",
+     "116,210": "4ff338d067556013",
      "116,211": "dd6cb45962bccb3a",
      "117,210": "dd6cb45962bccb3a",
      "117,211": "dd6cb45962bccb3a"
@@ -113,22 +146,33 @@
     "product_note": "rings: IEM N0Q composite tiles, base reflectivity mosaic, counting rain-grade echo (20 dBZ and up, the legend's own floor) with the any-echo share beside it; the airport map draws NWS MRMS conus_cref_qcd, a QC'd composite reflectivity. Same physical quantity, different product, resolution and latency; neither is rainfall and neither is the gauge.",
     "error": null,
     "cells": {
-     "nearest": null,
+     "nearest": {
+      "km": 80.9,
+      "bearing": "NW",
+      "dbz": 49,
+      "kt": 0,
+      "radar": "EWX",
+      "valid": "2026-12-06T03:39:38Z",
+      "heading": null,
+      "closest_km": null,
+      "eta_min": null,
+      "status": "stationary"
+     },
      "inbound": null,
      "n_inbound": 0,
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -144,7 +188,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -162,10 +206,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "5891d382d7f297b2",
     "ring_tiles": {
      "154,189": "dd6cb45962bccb3a",
@@ -185,16 +229,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -210,7 +254,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -228,10 +272,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "c904a682539b996f",
     "ring_tiles": {
      "130,189": "dd6cb45962bccb3a",
@@ -253,16 +297,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -278,7 +322,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -296,10 +340,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "5891d382d7f297b2",
     "ring_tiles": {
      "117,206": "dd6cb45962bccb3a",
@@ -314,14 +358,14 @@
     "error": null,
     "cells": {
      "nearest": {
-      "km": 140.2,
+      "km": 113.0,
       "bearing": "NNW",
-      "dbz": 54,
-      "kt": 37,
-      "radar": "FDR",
-      "valid": "2026-12-06T03:32:03Z",
-      "heading": "NNE",
-      "closest_km": 140.5,
+      "dbz": 48,
+      "kt": 39,
+      "radar": "FWS",
+      "valid": "2026-12-06T03:44:06Z",
+      "heading": "SE",
+      "closest_km": 47.9,
       "eta_min": null,
       "status": "passing wide"
      },
@@ -330,16 +374,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -355,7 +399,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -371,15 +415,15 @@
     "pct30_strong": 0.0,
     "pct10_any": 0.0,
     "max_dbz10": null,
-    "max_dbz30": 12.5,
+    "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "1b648bf8ca4a9c24",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "5891d382d7f297b2",
     "ring_tiles": {
-     "146,195": "bdca255e52f58d67",
+     "146,195": "dd6cb45962bccb3a",
      "146,196": "dd6cb45962bccb3a"
     },
     "radar_quorum": "143/147",
@@ -396,16 +440,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -421,7 +465,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -431,23 +475,23 @@
     "error": "<HTTPError 401: 'Unauthorized'>"
    },
    "radar": {
-    "pct10": 2.2,
-    "pct30": 7.6,
-    "pct60": 11.7,
+    "pct10": 3.4,
+    "pct30": 4.5,
+    "pct60": 10.8,
     "pct30_strong": 0.0,
     "pct10_any": 100.0,
-    "max_dbz10": 25.5,
-    "max_dbz30": 33.5,
+    "max_dbz10": 26.0,
+    "max_dbz30": 35.5,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "173e2ebfd718e8c9",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "d480b51e096df4cc",
     "ring_tiles": {
-     "106,194": "7507caceaadca46a",
-     "107,193": "fe0c44b3f58094fc",
-     "107,194": "05aba02ac17ddcf9"
+     "106,194": "c67547cd7a76e820",
+     "107,193": "726289506b025cea",
+     "107,194": "efab5dd25a5083ce"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -458,12 +502,12 @@
     "error": null,
     "cells": {
      "nearest": {
-      "km": 149.5,
-      "bearing": "S",
-      "dbz": 42,
+      "km": 63.7,
+      "bearing": "WSW",
+      "dbz": 34,
       "kt": 0,
-      "radar": "PUX",
-      "valid": "2026-12-06T03:35:24Z",
+      "radar": "FTG",
+      "valid": "2026-12-06T03:38:19Z",
       "heading": null,
       "closest_km": null,
       "eta_min": null,
@@ -474,16 +518,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
-    "verdict": "composite echo 7.6% in the 30 km ring"
+    "verdict": "composite echo 4.5% in the 30 km ring"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -499,7 +543,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -517,10 +561,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "cce8d3896d6694c5",
     "ring_tiles": {
      "150,192": "dd6cb45962bccb3a"
@@ -539,16 +583,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -564,7 +608,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -575,20 +619,20 @@
    },
    "radar": {
     "pct10": 0.0,
-    "pct30": 0.1,
-    "pct60": 0.3,
+    "pct30": 0.0,
+    "pct60": 0.2,
     "pct30_strong": 0.0,
-    "pct10_any": 0.6,
-    "max_dbz10": 2.0,
-    "max_dbz30": 29.5,
+    "pct10_any": 0.0,
+    "max_dbz10": null,
+    "max_dbz30": 23.0,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "867dd050da09c8d8",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "87e4905b41d8ad2c",
     "ring_tiles": {
-     "120,211": "22f81241d0e7a3fd"
+     "120,211": "3577f276d04d9288"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -599,14 +643,14 @@
     "error": null,
     "cells": {
      "nearest": {
-      "km": 105.0,
+      "km": 108.4,
       "bearing": "NE",
-      "dbz": 44,
-      "kt": 37,
+      "dbz": 45,
+      "kt": 35,
       "radar": "HGX",
-      "valid": "2026-12-06T03:31:36Z",
+      "valid": "2026-12-06T03:37:10Z",
       "heading": "NNE",
-      "closest_km": 105.3,
+      "closest_km": 108.7,
       "eta_min": null,
       "status": "passing wide"
      },
@@ -615,16 +659,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
-    "verdict": "composite echo 0.1% in the 30 km ring"
+    "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -640,7 +684,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -651,20 +695,20 @@
    },
    "radar": {
     "pct10": 0.0,
-    "pct30": 0.1,
+    "pct30": 0.0,
     "pct60": 0.0,
     "pct30_strong": 0.0,
-    "pct10_any": 2.9,
-    "max_dbz10": 7.5,
-    "max_dbz30": 24.0,
+    "pct10_any": 1.3,
+    "max_dbz10": 5.5,
+    "max_dbz30": 22.5,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "40b0640a9ea0ae3e",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "c676cc2cac45ac76",
     "ring_tiles": {
-     "87,204": "856ebd8afd29228b"
+     "87,204": "179ae1245de21ea9"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -680,16 +724,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
-    "verdict": "composite echo 0.1% in the 30 km ring"
+    "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -705,7 +749,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -716,21 +760,21 @@
    },
    "radar": {
     "pct10": 0.0,
-    "pct30": 0.1,
-    "pct60": 0.1,
+    "pct30": 0.0,
+    "pct60": 0.0,
     "pct30_strong": 0.0,
-    "pct10_any": 1.1,
-    "max_dbz10": 2.0,
-    "max_dbz30": 27.0,
+    "pct10_any": 1.0,
+    "max_dbz10": -3.5,
+    "max_dbz30": 25.0,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "df9ebc6cec7d163a",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "e5fbd53a0d609585",
     "ring_tiles": {
-     "92,200": "eee7f98865ab4916",
-     "92,201": "ab66d81d1afd668f"
+     "92,200": "25f54c05c026349a",
+     "92,201": "2931ec48e37ddd37"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -746,16 +790,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
-    "verdict": "composite echo 0.1% in the 30 km ring"
+    "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -771,7 +815,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -787,16 +831,16 @@
     "pct30_strong": 0.0,
     "pct10_any": 0.0,
     "max_dbz10": null,
-    "max_dbz30": null,
+    "max_dbz30": -9.0,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "f10cdc47210c8eae",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "cf843c04cfe3fa01",
     "ring_tiles": {
      "141,217": "dd6cb45962bccb3a",
-     "141,218": "143a9c49d6b1281f"
+     "141,218": "9c48483a859ebc98"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -812,16 +856,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -837,7 +881,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -855,10 +899,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "cce8d3896d6694c5",
     "ring_tiles": {
      "123,184": "dd6cb45962bccb3a"
@@ -877,16 +921,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -902,7 +946,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -918,15 +962,15 @@
     "pct30_strong": 0.0,
     "pct10_any": 0.0,
     "max_dbz10": null,
-    "max_dbz30": 10.0,
+    "max_dbz30": 1.0,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "a26bb313b6305981",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "fa4cb12219a4d7c5",
     "ring_tiles": {
-     "127,211": "d9428ddea6c35c56"
+     "127,211": "c8e8c36a79a2d70f"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -937,32 +981,32 @@
     "error": null,
     "cells": {
      "nearest": {
-      "km": 93.1,
+      "km": 96.7,
       "bearing": "NE",
-      "dbz": 47,
-      "kt": 0,
+      "dbz": 44,
+      "kt": 21,
       "radar": "MOB",
-      "valid": "2026-12-06T03:34:07Z",
-      "heading": null,
-      "closest_km": null,
+      "valid": "2026-12-06T03:42:55Z",
+      "heading": "N",
+      "closest_km": 97.0,
       "eta_min": null,
-      "status": "stationary"
+      "status": "passing wide"
      },
      "inbound": null,
      "n_inbound": 0,
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -978,7 +1022,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -996,10 +1040,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "cce8d3896d6694c5",
     "ring_tiles": {
      "150,192": "dd6cb45962bccb3a"
@@ -1018,16 +1062,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1043,7 +1087,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1053,22 +1097,22 @@
     "error": "<HTTPError 401: 'Unauthorized'>"
    },
    "radar": {
-    "pct10": 97.4,
-    "pct30": 78.8,
-    "pct60": 74.5,
-    "pct30_strong": 6.0,
+    "pct10": 93.6,
+    "pct30": 75.2,
+    "pct60": 73.1,
+    "pct30_strong": 5.7,
     "pct10_any": 100.0,
-    "max_dbz10": 52.0,
-    "max_dbz30": 52.0,
+    "max_dbz10": 54.0,
+    "max_dbz30": 54.0,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "c8f8415d195e7af3",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "1f577e5f77ae6b60",
     "ring_tiles": {
-     "117,201": "b61936e1c9318acb",
-     "117,202": "53c15506f357e36b"
+     "117,201": "1cb632ab5ff02536",
+     "117,202": "93d5df2e961d48e5"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -1079,128 +1123,81 @@
     "error": null,
     "cells": {
      "nearest": {
-      "km": 8.8,
-      "bearing": "WNW",
-      "dbz": 44,
-      "kt": 0,
+      "km": 12.5,
+      "bearing": "N",
+      "dbz": 45,
+      "kt": 52,
       "radar": "FDR",
-      "valid": "2026-12-06T03:32:03Z",
-      "heading": null,
-      "closest_km": null,
+      "valid": "2026-12-06T03:38:11Z",
+      "heading": "NE",
+      "closest_km": 12.5,
       "eta_min": null,
-      "status": "stationary"
+      "status": "passing wide"
      },
-     "inbound": {
-      "km": 94.4,
-      "bearing": "SSW",
-      "dbz": 53,
-      "kt": 84,
-      "radar": "TLX",
-      "valid": "2026-12-06T03:32:34Z",
-      "heading": "NNE",
-      "closest_km": 7.1,
-      "eta_min": 36,
-      "status": "closing"
-     },
-     "n_inbound": 1,
+     "inbound": null,
+     "n_inbound": 0,
      "cells": [
       {
-       "km": 8.8,
-       "bearing": "WNW",
-       "dbz": 44,
-       "kt": 0,
+       "km": 12.5,
+       "bearing": "N",
+       "dbz": 45,
+       "kt": 52,
        "radar": "FDR",
-       "valid": "2026-12-06T03:32:03Z",
-       "heading": null,
-       "closest_km": null,
-       "eta_min": null,
-       "status": "stationary"
-      },
-      {
-       "km": 48.0,
-       "bearing": "ESE",
-       "dbz": 55,
-       "kt": 64,
-       "radar": "FDR",
-       "valid": "2026-12-06T03:32:03Z",
-       "heading": "NNE",
-       "closest_km": 46.5,
+       "valid": "2026-12-06T03:38:11Z",
+       "heading": "NE",
+       "closest_km": 12.5,
        "eta_min": null,
        "status": "passing wide"
       },
       {
-       "km": 49.2,
-       "bearing": "E",
-       "dbz": 56,
+       "km": 51.1,
+       "bearing": "ESE",
+       "dbz": 54,
+       "kt": 62,
+       "radar": "FDR",
+       "valid": "2026-12-06T03:38:11Z",
+       "heading": "NNE",
+       "closest_km": 51.1,
+       "eta_min": null,
+       "status": "passing wide"
+      },
+      {
+       "km": 53.5,
+       "bearing": "SW",
+       "dbz": 43,
        "kt": 31,
        "radar": "FDR",
-       "valid": "2026-12-06T03:32:03Z",
+       "valid": "2026-12-06T03:38:11Z",
        "heading": "ENE",
-       "closest_km": 49.2,
+       "closest_km": 28.9,
        "eta_min": null,
        "status": "passing wide"
       },
       {
-       "km": 51.3,
-       "bearing": "ESE",
+       "km": 54.9,
+       "bearing": "E",
        "dbz": 60,
-       "kt": 29,
+       "kt": 33,
        "radar": "TLX",
-       "valid": "2026-12-06T03:32:34Z",
-       "heading": "NNE",
-       "closest_km": 50.0,
-       "eta_min": null,
-       "status": "passing wide"
-      },
-      {
-       "km": 51.9,
-       "bearing": "ESE",
-       "dbz": 55,
-       "kt": 45,
-       "radar": "TLX",
-       "valid": "2026-12-06T03:32:34Z",
+       "valid": "2026-12-06T03:39:29Z",
        "heading": "ENE",
-       "closest_km": 51.9,
-       "eta_min": null,
-       "status": "passing wide"
-      },
-      {
-       "km": 55.1,
-       "bearing": "ENE",
-       "dbz": 54,
-       "kt": 37,
-       "radar": "FDR",
-       "valid": "2026-12-06T03:32:03Z",
-       "heading": "ENE",
-       "closest_km": 55.2,
-       "eta_min": null,
-       "status": "passing wide"
-      },
-      {
-       "km": 58.6,
-       "bearing": "ENE",
-       "dbz": 60,
-       "kt": 43,
-       "radar": "TLX",
-       "valid": "2026-12-06T03:32:34Z",
-       "heading": "ENE",
-       "closest_km": 58.7,
+       "closest_km": 54.9,
        "eta_min": null,
        "status": "passing wide"
       }
      ],
-     "n_within_60": 7,
+     "n_within_60": 4,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
-    "verdict": "53 dBZ core arrives in about 36 min, passing 7.1 km from the gauge (now 94.4 km SSW, moving NNE at 84 kt)"
+    "verdict": "nearest cell 12.5 km N (45 dBZ), moving NE at 52 kt, NOT on track for the gauge"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1216,7 +1213,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1234,10 +1231,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "c904a682539b996f",
     "ring_tiles": {
      "148,193": "dd6cb45962bccb3a",
@@ -1259,16 +1256,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1284,7 +1281,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1298,17 +1295,17 @@
     "pct30": 0.2,
     "pct60": 0.1,
     "pct30_strong": 0.0,
-    "pct10_any": 0.0,
-    "max_dbz10": null,
-    "max_dbz30": 32.0,
+    "pct10_any": 1.2,
+    "max_dbz10": 15.5,
+    "max_dbz30": 35.0,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "94582acfb63af56f",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "c370501bfee66f06",
     "ring_tiles": {
-     "96,205": "9f0c4ccf6fd96004"
+     "96,205": "d24f17c448ae974e"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -1324,16 +1321,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "composite echo 0.2% in the 30 km ring"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1349,73 +1346,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
-   "error": "<HTTPError 401: 'Unauthorized'>",
-   "fc": {
-    "fetched_utc": null,
-    "day": "2026-12-05",
-    "hours": [],
-    "day_pct": null,
-    "error": "<HTTPError 401: 'Unauthorized'>"
-   },
-   "radar": {
-    "pct10": 0.0,
-    "pct30": 0.0,
-    "pct60": 0.0,
-    "pct30_strong": 0.0,
-    "pct10_any": 0.0,
-    "max_dbz10": null,
-    "max_dbz30": 12.5,
-    "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
-    "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "6872e68772c90bf3",
-    "ring_tiles": {
-     "115,211": "e86fc29dbf1d449f",
-     "115,212": "dd6cb45962bccb3a",
-     "116,211": "dd6cb45962bccb3a",
-     "116,212": "dd6cb45962bccb3a"
-    },
-    "radar_quorum": "143/147",
-    "scan_meta_error": null,
-    "coverage10_pct": 100.0,
-    "coverage30_pct": 100.0,
-    "coverage60_pct": 100.0,
-    "product_note": "rings: IEM N0Q composite tiles, base reflectivity mosaic, counting rain-grade echo (20 dBZ and up, the legend's own floor) with the any-echo share beside it; the airport map draws NWS MRMS conus_cref_qcd, a QC'd composite reflectivity. Same physical quantity, different product, resolution and latency; neither is rainfall and neither is the gauge.",
-    "error": null,
-    "cells": {
-     "nearest": null,
-     "inbound": null,
-     "n_inbound": 0,
-     "cells": [],
-     "n_within_60": 0,
-     "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
-    },
-    "verdict": "no cell on track and no composite echo within 30 km"
-   },
-   "tile": {
-    "unchanged_min": 30388.0,
-    "since_utc": "2026-11-15T01:15:01.490380+00:00",
-    "site_block_stale": true,
-    "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
-    "stale": false
-   },
-   "today_in": null,
-   "today_src": null,
-   "today_day": "2026-12-05"
-  },
-  "KSEA": {
-   "role": "leading",
-   "precip1h": null,
-   "precip6h": null,
-   "precip24h": null,
-   "wx": null,
-   "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1433,16 +1364,93 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "5f1f08340d1f304f",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "933d0c1d4d822a2f",
     "ring_tiles": {
-     "81,178": "3d1fe4ee3ceb3f1b",
-     "81,179": "52f092eb5ff3380a",
-     "82,178": "936ef2478ff8444f",
-     "82,179": "bc5ad3cb70923a08"
+     "115,211": "6dc89b6b84afb7b0",
+     "115,212": "dd6cb45962bccb3a",
+     "116,211": "dd6cb45962bccb3a",
+     "116,212": "dd6cb45962bccb3a"
+    },
+    "radar_quorum": "143/147",
+    "scan_meta_error": null,
+    "coverage10_pct": 100.0,
+    "coverage30_pct": 100.0,
+    "coverage60_pct": 100.0,
+    "product_note": "rings: IEM N0Q composite tiles, base reflectivity mosaic, counting rain-grade echo (20 dBZ and up, the legend's own floor) with the any-echo share beside it; the airport map draws NWS MRMS conus_cref_qcd, a QC'd composite reflectivity. Same physical quantity, different product, resolution and latency; neither is rainfall and neither is the gauge.",
+    "error": null,
+    "cells": {
+     "nearest": {
+      "km": 129.3,
+      "bearing": "N",
+      "dbz": 49,
+      "kt": 0,
+      "radar": "EWX",
+      "valid": "2026-12-06T03:39:38Z",
+      "heading": null,
+      "closest_km": null,
+      "eta_min": null,
+      "status": "stationary"
+     },
+     "inbound": null,
+     "n_inbound": 0,
+     "cells": [],
+     "n_within_60": 0,
+     "source": "IEM NEXRAD storm attributes",
+     "checked_utc": "2026-12-06T03:47:42Z"
+    },
+    "verdict": "no cell on track and no composite echo within 30 km"
+   },
+   "tile": {
+    "unchanged_min": 30393.0,
+    "since_utc": "2026-11-15T01:15:01.490380+00:00",
+    "site_block_stale": true,
+    "frame_age_min": 3.0,
+    "frame_utc": "2026-12-06T03:45:00Z",
+    "stale": false
+   },
+   "today_in": null,
+   "today_src": null,
+   "today_day": "2026-12-05"
+  },
+  "KSEA": {
+   "role": "leading",
+   "precip1h": null,
+   "precip6h": null,
+   "precip24h": null,
+   "wx": null,
+   "valid_local": null,
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
+   "error": "<HTTPError 401: 'Unauthorized'>",
+   "fc": {
+    "fetched_utc": null,
+    "day": "2026-12-05",
+    "hours": [],
+    "day_pct": null,
+    "error": "<HTTPError 401: 'Unauthorized'>"
+   },
+   "radar": {
+    "pct10": 0.0,
+    "pct30": 0.0,
+    "pct60": 0.0,
+    "pct30_strong": 0.0,
+    "pct10_any": 0.0,
+    "max_dbz10": null,
+    "max_dbz30": null,
+    "rain_grade_dbz": 20.0,
+    "frame_utc": "2026-12-06T03:45:00Z",
+    "source": "IEM NEXRAD composite (N0Q)",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "45382452231eee7d",
+    "ring_tiles": {
+     "81,178": "35814948783dbdd6",
+     "81,179": "4adc562cdc4d75a2",
+     "82,178": "d8ac594f40aa5751",
+     "82,179": "f8fcf9abb24723d9"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -1458,16 +1466,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1483,7 +1491,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1501,14 +1509,14 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "8c7327e4b0bd1edc",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "5891d382d7f297b2",
     "ring_tiles": {
      "81,198": "dd6cb45962bccb3a",
-     "82,198": "edccf220dcb44b92"
+     "82,198": "dd6cb45962bccb3a"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -1524,16 +1532,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1549,7 +1557,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1567,10 +1575,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "cce8d3896d6694c5",
     "ring_tiles": {
      "149,193": "dd6cb45962bccb3a"
@@ -1589,16 +1597,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1614,7 +1622,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1632,14 +1640,14 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "ae515bdaf6a278da",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "99077ec6258db822",
     "ring_tiles": {
      "137,193": "dd6cb45962bccb3a",
-     "138,193": "dd6cb45962bccb3a",
+     "138,193": "efffd7027c769cb6",
      "138,194": "dd6cb45962bccb3a"
     },
     "radar_quorum": "143/147",
@@ -1656,16 +1664,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 38284.0,
+    "unchanged_min": 38289.0,
     "since_utc": "2026-11-09T13:39:01.738637+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1681,7 +1689,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1699,10 +1707,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "5891d382d7f297b2",
     "ring_tiles": {
      "130,188": "dd6cb45962bccb3a",
@@ -1722,16 +1730,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1747,7 +1755,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1758,20 +1766,20 @@
    },
    "radar": {
     "pct10": 0.0,
-    "pct30": 0.1,
-    "pct60": 0.2,
+    "pct30": 0.2,
+    "pct60": 0.1,
     "pct30_strong": 0.0,
-    "pct10_any": 0.9,
-    "max_dbz10": 12.5,
-    "max_dbz30": 20.5,
+    "pct10_any": 0.1,
+    "max_dbz10": 10.5,
+    "max_dbz30": 22.5,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "38463d976ee0f64f",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "b31a34b7bfe7b6af",
     "ring_tiles": {
-     "135,197": "23fccf7565443871"
+     "135,197": "d410b78ad05754e7"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -1787,16 +1795,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
-    "verdict": "composite echo 0.1% in the 30 km ring"
+    "verdict": "composite echo 0.2% in the 30 km ring"
    },
    "tile": {
-    "unchanged_min": 38845.0,
+    "unchanged_min": 38850.0,
     "since_utc": "2026-11-09T04:18:01.494362+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1812,7 +1820,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1830,14 +1838,14 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "cc42e696bdd27ed4",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "5891d382d7f297b2",
     "ring_tiles": {
      "118,210": "dd6cb45962bccb3a",
-     "119,210": "c1528845a4aff89d"
+     "119,210": "dd6cb45962bccb3a"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
@@ -1853,16 +1861,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1878,7 +1886,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1896,10 +1904,10 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
     "tiles_sha": "cce8d3896d6694c5",
     "ring_tiles": {
      "154,190": "dd6cb45962bccb3a"
@@ -1918,16 +1926,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -1943,7 +1951,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -1961,22 +1969,17 @@
     "max_dbz10": null,
     "max_dbz30": null,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "c904a682539b996f",
-    "ring_tiles": {
-     "141,192": "dd6cb45962bccb3a",
-     "141,193": "dd6cb45962bccb3a",
-     "142,192": "dd6cb45962bccb3a",
-     "142,193": "dd6cb45962bccb3a"
-    },
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": null,
+    "ring_tiles": null,
     "radar_quorum": "143/147",
     "scan_meta_error": null,
-    "coverage10_pct": 100.0,
-    "coverage30_pct": 100.0,
-    "coverage60_pct": 100.0,
+    "coverage10_pct": 82.8,
+    "coverage30_pct": 76.2,
+    "coverage60_pct": 75.9,
     "product_note": "rings: IEM N0Q composite tiles, base reflectivity mosaic, counting rain-grade echo (20 dBZ and up, the legend's own floor) with the any-echo share beside it; the airport map draws NWS MRMS conus_cref_qcd, a QC'd composite reflectivity. Same physical quantity, different product, resolution and latency; neither is rainfall and neither is the gauge.",
     "error": null,
     "cells": {
@@ -1986,16 +1989,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -2011,7 +2014,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -2021,27 +2024,27 @@
     "error": "<HTTPError 401: 'Unauthorized'>"
    },
    "radar": {
-    "pct10": 0.3,
+    "pct10": 0.2,
     "pct30": 1.0,
-    "pct60": 0.4,
+    "pct60": 0.3,
     "pct30_strong": 0.1,
-    "pct10_any": 28.0,
-    "max_dbz10": 30.0,
-    "max_dbz30": 47.5,
+    "pct10_any": 25.9,
+    "max_dbz10": 26.5,
+    "max_dbz30": 44.5,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "17018b0ed8cce6aa",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "a31229f7ec47d699",
     "ring_tiles": {
-     "104,202": "8e66e136da758534"
+     "104,202": "1f4e399489c1bd10"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
     "coverage10_pct": 100.0,
     "coverage30_pct": 100.0,
-    "coverage60_pct": 100.0,
+    "coverage60_pct": 99.5,
     "product_note": "rings: IEM N0Q composite tiles, base reflectivity mosaic, counting rain-grade echo (20 dBZ and up, the legend's own floor) with the any-echo share beside it; the airport map draws NWS MRMS conus_cref_qcd, a QC'd composite reflectivity. Same physical quantity, different product, resolution and latency; neither is rainfall and neither is the gauge.",
     "error": null,
     "cells": {
@@ -2051,16 +2054,16 @@
      "cells": [],
      "n_within_60": 0,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
     "verdict": "composite echo 1.0% in the 30 km ring, 0.1% of it heavy"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
@@ -2076,7 +2079,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -2087,77 +2090,100 @@
    },
    "radar": {
     "pct10": 100.0,
-    "pct30": 92.3,
-    "pct60": 75.4,
-    "pct30_strong": 2.1,
+    "pct30": 93.4,
+    "pct60": 76.8,
+    "pct30_strong": 4.0,
     "pct10_any": 100.0,
-    "max_dbz10": 40.0,
-    "max_dbz30": 46.0,
+    "max_dbz10": 40.5,
+    "max_dbz30": 47.0,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "e79dbde352da8afe",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "348311a58381a8fb",
     "ring_tiles": {
-     "123,198": "55d99f33c8c81665",
-     "123,199": "d1384f9503886f08"
+     "123,198": "bc9e307befc430c1",
+     "123,199": "10392e29c544e7ed"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
     "coverage10_pct": 100.0,
     "coverage30_pct": 100.0,
-    "coverage60_pct": 100.0,
+    "coverage60_pct": 99.5,
     "product_note": "rings: IEM N0Q composite tiles, base reflectivity mosaic, counting rain-grade echo (20 dBZ and up, the legend's own floor) with the any-echo share beside it; the airport map draws NWS MRMS conus_cref_qcd, a QC'd composite reflectivity. Same physical quantity, different product, resolution and latency; neither is rainfall and neither is the gauge.",
     "error": null,
     "cells": {
      "nearest": {
-      "km": 53.7,
+      "km": 41.2,
       "bearing": "SW",
-      "dbz": 52,
-      "kt": 49,
+      "dbz": 55,
+      "kt": 45,
       "radar": "EAX",
-      "valid": "2026-12-06T03:30:40Z",
+      "valid": "2026-12-06T03:41:31Z",
       "heading": "NE",
-      "closest_km": 16.0,
-      "eta_min": null,
-      "status": "passing wide"
+      "closest_km": 4.0,
+      "eta_min": 30,
+      "status": "closing"
      },
-     "inbound": null,
-     "n_inbound": 0,
+     "inbound": {
+      "km": 41.2,
+      "bearing": "SW",
+      "dbz": 55,
+      "kt": 45,
+      "radar": "EAX",
+      "valid": "2026-12-06T03:41:31Z",
+      "heading": "NE",
+      "closest_km": 4.0,
+      "eta_min": 30,
+      "status": "closing"
+     },
+     "n_inbound": 1,
      "cells": [
       {
-       "km": 53.7,
+       "km": 41.2,
        "bearing": "SW",
-       "dbz": 52,
-       "kt": 49,
+       "dbz": 55,
+       "kt": 45,
        "radar": "EAX",
-       "valid": "2026-12-06T03:30:40Z",
+       "valid": "2026-12-06T03:41:31Z",
        "heading": "NE",
-       "closest_km": 16.0,
+       "closest_km": 4.0,
+       "eta_min": 30,
+       "status": "closing"
+      },
+      {
+       "km": 49.9,
+       "bearing": "WSW",
+       "dbz": 55,
+       "kt": 41,
+       "radar": "EAX",
+       "valid": "2026-12-06T03:41:31Z",
+       "heading": "NNE",
+       "closest_km": 31.7,
        "eta_min": null,
        "status": "passing wide"
       }
      ],
-     "n_within_60": 1,
+     "n_within_60": 2,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
-    "verdict": "composite echo 92.3% in the 30 km ring, 2.1% of it heavy"
+    "verdict": "55 dBZ core arrives in about 30 min, passing 4.0 km from the gauge (now 41.2 km SW, moving NE at 45 kt)"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
    "today_src": null,
    "today_day": "2026-12-05",
    "cellin_episode_utc": "2026-12-06T02:31:01.625418+00:00",
-   "cellin_last_utc": "2026-12-06T03:32:02.104989+00:00"
+   "cellin_last_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KIND": {
    "role": "leading",
@@ -2166,7 +2192,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -2176,6 +2202,52 @@
     "error": "<HTTPError 401: 'Unauthorized'>"
    },
    "radar": {
+    "pct10": null,
+    "pct30": null,
+    "pct60": null,
+    "pct30_strong": null,
+    "pct10_any": null,
+    "max_dbz10": null,
+    "max_dbz30": null,
+    "rain_grade_dbz": 20.0,
+    "frame_utc": "2026-12-06T03:45:00Z",
+    "source": "IEM NEXRAD composite (N0Q)",
+    "scan_valid_utc": null,
+    "read_utc": null,
+    "tiles_sha": null,
+    "ring_tiles": null,
+    "radar_quorum": null,
+    "scan_meta_error": null,
+    "coverage10_pct": null,
+    "coverage30_pct": null,
+    "coverage60_pct": null,
+    "product_note": null,
+    "error": "tile fetch failed",
+    "cells": {
+     "nearest": null,
+     "inbound": null,
+     "n_inbound": 0,
+     "cells": [],
+     "n_within_60": 0,
+     "source": "IEM NEXRAD storm attributes",
+     "checked_utc": "2026-12-06T03:47:42Z"
+    },
+    "verdict": "no cell on track and no composite echo within 30 km"
+   },
+   "tile": {
+    "unchanged_min": 30393.0,
+    "since_utc": "2026-11-15T01:15:01.490380+00:00",
+    "site_block_stale": true,
+    "frame_age_min": 3.0,
+    "frame_utc": "2026-12-06T03:45:00Z",
+    "stale": false
+   },
+   "today_in": null,
+   "today_src": null,
+   "today_day": "2026-12-05",
+   "cellin_episode_utc": "2026-12-04T13:41:01.870715+00:00",
+   "cellin_last_utc": "2026-12-04T13:45:01.917412+00:00",
+   "radar_last_usable": {
     "pct10": 0.0,
     "pct30": 0.0,
     "pct60": 0.0,
@@ -2209,20 +2281,7 @@
      "checked_utc": "2026-12-06T03:40:23Z"
     },
     "verdict": "no cell on track and no composite echo within 30 km"
-   },
-   "tile": {
-    "unchanged_min": 30388.0,
-    "since_utc": "2026-11-15T01:15:01.490380+00:00",
-    "site_block_stale": true,
-    "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
-    "stale": false
-   },
-   "today_in": null,
-   "today_src": null,
-   "today_day": "2026-12-05",
-   "cellin_episode_utc": "2026-12-04T13:41:01.870715+00:00",
-   "cellin_last_utc": "2026-12-04T13:45:01.917412+00:00"
+   }
   },
   "KSTL": {
    "role": "leading",
@@ -2231,7 +2290,7 @@
    "precip24h": null,
    "wx": null,
    "valid_local": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00",
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00",
    "error": "<HTTPError 401: 'Unauthorized'>",
    "fc": {
     "fetched_utc": null,
@@ -2241,90 +2300,89 @@
     "error": "<HTTPError 401: 'Unauthorized'>"
    },
    "radar": {
-    "pct10": 89.1,
-    "pct30": 57.0,
-    "pct60": 29.4,
+    "pct10": 84.9,
+    "pct30": 64.6,
+    "pct60": 32.9,
     "pct30_strong": 0.0,
     "pct10_any": 100.0,
-    "max_dbz10": 32.5,
-    "max_dbz30": 41.0,
+    "max_dbz10": 37.0,
+    "max_dbz30": 45.5,
     "rain_grade_dbz": 20.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "source": "IEM NEXRAD composite (N0Q)",
-    "scan_valid_utc": "2026-12-06T03:40:00Z",
-    "read_utc": "2026-12-06T03:39:01Z",
-    "tiles_sha": "b3f852828baa7e19",
+    "scan_valid_utc": "2026-12-06T03:45:00Z",
+    "read_utc": "2026-12-06T03:44:01Z",
+    "tiles_sha": "acf1fcf1688574ba",
     "ring_tiles": {
-     "127,195": "66b39c88a83cbe31",
-     "127,196": "4ea10117afad3d52"
+     "127,195": "00e6059ce241985f",
+     "127,196": "bf18783663cde5c6"
     },
     "radar_quorum": "143/147",
     "scan_meta_error": null,
     "coverage10_pct": 100.0,
     "coverage30_pct": 100.0,
-    "coverage60_pct": 100.0,
+    "coverage60_pct": 91.8,
     "product_note": "rings: IEM N0Q composite tiles, base reflectivity mosaic, counting rain-grade echo (20 dBZ and up, the legend's own floor) with the any-echo share beside it; the airport map draws NWS MRMS conus_cref_qcd, a QC'd composite reflectivity. Same physical quantity, different product, resolution and latency; neither is rainfall and neither is the gauge.",
     "error": null,
     "cells": {
      "nearest": {
-      "km": 37.0,
+      "km": 56.1,
       "bearing": "SW",
-      "dbz": 42,
-      "kt": 31,
+      "dbz": 46,
+      "kt": 14,
       "radar": "LSX",
-      "valid": "2026-12-06T03:31:11Z",
-      "heading": "ENE",
-      "closest_km": 19.0,
+      "valid": "2026-12-06T03:41:32Z",
+      "heading": "ESE",
+      "closest_km": 47.0,
       "eta_min": null,
       "status": "passing wide"
      },
-     "inbound": null,
-     "n_inbound": 0,
+     "inbound": {
+      "km": 101.7,
+      "bearing": "SW",
+      "dbz": 44,
+      "kt": 47,
+      "radar": "LSX",
+      "valid": "2026-12-06T03:41:32Z",
+      "heading": "NE",
+      "closest_km": 0.5,
+      "eta_min": 70,
+      "status": "closing"
+     },
+     "n_inbound": 2,
      "cells": [
       {
-       "km": 37.0,
+       "km": 56.1,
        "bearing": "SW",
-       "dbz": 42,
-       "kt": 31,
+       "dbz": 46,
+       "kt": 14,
        "radar": "LSX",
-       "valid": "2026-12-06T03:31:11Z",
-       "heading": "ENE",
-       "closest_km": 19.0,
-       "eta_min": null,
-       "status": "passing wide"
-      },
-      {
-       "km": 59.7,
-       "bearing": "WSW",
-       "dbz": 45,
-       "kt": 10,
-       "radar": "LSX",
-       "valid": "2026-12-06T03:31:11Z",
-       "heading": "SE",
-       "closest_km": 54.7,
+       "valid": "2026-12-06T03:41:32Z",
+       "heading": "ESE",
+       "closest_km": 47.0,
        "eta_min": null,
        "status": "passing wide"
       }
      ],
-     "n_within_60": 2,
+     "n_within_60": 1,
      "source": "IEM NEXRAD storm attributes",
-     "checked_utc": "2026-12-06T03:40:23Z"
+     "checked_utc": "2026-12-06T03:47:42Z"
     },
-    "verdict": "composite echo 57.0% in the 30 km ring"
+    "verdict": "44 dBZ core arrives in about 70 min, passing 0.5 km from the gauge (now 101.7 km SW, moving NE at 47 kt); 2 cells on track"
    },
    "tile": {
-    "unchanged_min": 30388.0,
+    "unchanged_min": 30393.0,
     "since_utc": "2026-11-15T01:15:01.490380+00:00",
     "site_block_stale": true,
     "frame_age_min": 3.0,
-    "frame_utc": "2026-12-06T03:40:00Z",
+    "frame_utc": "2026-12-06T03:45:00Z",
     "stale": false
    },
    "today_in": null,
    "today_src": null,
    "today_day": "2026-12-05",
    "cellin_episode_utc": "2026-12-06T02:19:01.575937+00:00",
-   "cellin_last_utc": "2026-12-06T03:38:01.160879+00:00"
+   "cellin_last_utc": "2026-12-06T03:48:01.322684+00:00"
   }
  },
  "feeds": {
@@ -2333,10 +2391,10 @@
    "note": "HALT file present",
    "heartbeat_utc": "2026-10-16T14:41:40.518002+00:00",
    "stale": true,
-   "seen_utc": "2026-12-06T03:43:01.213346+00:00"
+   "seen_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "radar": {
-   "computed_utc": "2026-12-06T03:39:01.170857+00:00",
+   "computed_utc": "2026-12-06T03:44:01.314466+00:00",
    "error": null,
    "n": 32,
    "record": {
@@ -2389,7 +2447,7 @@
    "precip": null,
    "issueTime": null,
    "isOfficial": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KATL": {
    "date": "2026-12-05",
@@ -2398,7 +2456,7 @@
    "precip": "T",
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KAUS": {
    "date": "2026-12-05",
@@ -2407,7 +2465,7 @@
    "precip": "T",
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KBOS": {
    "date": "2026-12-05",
@@ -2416,7 +2474,7 @@
    "precip": 0.5,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KCLL": {
    "date": "2026-12-05",
@@ -2425,7 +2483,7 @@
    "precip": "T",
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KCMH": {
    "date": "2026-12-05",
@@ -2434,7 +2492,7 @@
    "precip": 0.24,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KDCA": {
    "date": "2026-12-05",
@@ -2443,7 +2501,7 @@
    "precip": 0.1,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KDEN": {
    "date": "2026-12-05",
@@ -2452,7 +2510,7 @@
    "precip": 0.01,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KDFW": {
    "date": "2026-12-05",
@@ -2461,7 +2519,7 @@
    "precip": 0.05,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KEWR": {
    "date": "2026-12-05",
@@ -2470,7 +2528,7 @@
    "precip": 0.32,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KHOU": {
    "date": "2026-12-05",
@@ -2479,7 +2537,7 @@
    "precip": 0.05,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KIND": {
    "date": "2026-12-05",
@@ -2488,7 +2546,7 @@
    "precip": "T",
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KLAS": {
    "date": "2026-12-05",
@@ -2497,7 +2555,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KLAX": {
    "date": "2026-12-05",
@@ -2506,7 +2564,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KLEX": {
    "date": "2026-12-05",
@@ -2515,7 +2573,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KMIA": {
    "date": "2026-12-05",
@@ -2524,7 +2582,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KMKE": {
    "date": "2026-12-05",
@@ -2533,7 +2591,7 @@
    "precip": 0.17,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KMSP": {
    "date": "2026-12-05",
@@ -2542,7 +2600,7 @@
    "precip": "T",
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KMSY": {
    "date": "2026-12-05",
@@ -2551,7 +2609,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KNYC": {
    "date": "2026-12-05",
@@ -2560,7 +2618,7 @@
    "precip": 0.35,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KOKC": {
    "date": "2026-12-05",
@@ -2569,7 +2627,7 @@
    "precip": null,
    "issueTime": null,
    "isOfficial": null,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KORD": {
    "date": "2026-12-05",
@@ -2578,7 +2636,7 @@
    "precip": "T",
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KPHL": {
    "date": "2026-12-05",
@@ -2587,7 +2645,7 @@
    "precip": 0.04,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KPHX": {
    "date": "2026-12-05",
@@ -2596,7 +2654,7 @@
    "precip": null,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KPIT": {
    "date": "2026-12-05",
@@ -2605,7 +2663,7 @@
    "precip": 0.05,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KPVD": {
    "date": "2026-12-05",
@@ -2614,7 +2672,7 @@
    "precip": 0.32,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KSAT": {
    "date": "2026-12-05",
@@ -2623,7 +2681,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KSEA": {
    "date": "2026-12-05",
@@ -2632,7 +2690,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KSFO": {
    "date": "2026-12-05",
@@ -2641,7 +2699,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KSGF": {
    "date": "2026-12-05",
@@ -2650,7 +2708,7 @@
    "precip": 0.24,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KSTL": {
    "date": "2026-12-05",
@@ -2659,7 +2717,7 @@
    "precip": 0,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   },
   "KTTN": {
    "date": "2026-12-05",
@@ -2668,7 +2726,7 @@
    "precip": 0.19,
    "issueTime": "",
    "isOfficial": false,
-   "fetched_utc": "2026-12-06T03:43:01.213346+00:00"
+   "fetched_utc": "2026-12-06T03:48:01.322684+00:00"
   }
  }
 }
